@@ -1,0 +1,131 @@
+# 03 - CONDITIONAL STATEMENTS
+# Python Practice - Programming Foundations
+
+# 1. Simple IF statement
+age = 22
+
+if age >= 18:
+    print("You are eligible to vote")
+
+
+# 2. IF-ELSE statement
+number = 10
+
+if number > 0:
+    print("Positive number")
+else:
+    print("Negative number")
+
+
+# 3. IF-ELIF-ELSE statement
+marks = 85
+
+if marks >= 90:
+    print("Grade A+")
+elif marks >= 80:
+    print("Grade A")
+elif marks >= 70:
+    print("Grade B")
+elif marks >= 60:
+    print("Grade C")
+else:
+    print("Fail")
+
+
+# 4. EVEN OR ODD
+num = 7
+
+if num % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+
+# 5. POSITIVE, NEGATIVE OR ZERO
+num = 0
+
+if num > 0:
+    print("Positive")
+elif num < 0:
+    print("Negative")
+else:
+    print("Zero")
+
+
+# 6. LARGEST OF TWO NUMBERS
+a = 25
+b = 40
+
+if a > b:
+    print("A is largest")
+elif b > a:
+    print("B is largest")
+else:
+    print("Both are equal")
+
+
+# 7. LARGEST OF THREE NUMBERS
+a = 10
+b = 25
+c = 15
+
+if a > b and a > c:
+    print("A is largest")
+elif b > a and b > c:
+    print("B is largest")
+else:
+    print("C is largest")
+
+
+# 8. NESTED IF
+age = 22
+citizen = True
+
+if age >= 18:
+    if citizen:
+        print("Eligible to vote")
+    else:
+        print("Citizenship required")
+else:
+    print("You are underage")
+
+
+# 9. LEAP YEAR
+year = 2024
+
+if year % 400 == 0:
+    print("Leap year")
+elif year % 100 == 0:
+    print("Not a leap year")
+elif year % 4 == 0:
+    print("Leap year")
+else:
+    print("Not a leap year")
+
+
+# 10. SIMPLE LOGIN SYSTEM
+username = "Farhan"
+password = "12345"
+
+if username == "Farhan" and password == "12345":
+    print("Login successful")
+else:
+    print("Invalid username or password")
+
+
+# 11. TAKING INPUT FROM USER
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("You are an adult")
+else:
+    print("You are a minor")
+
+
+# 12. VOTING ELIGIBILITY
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("You can vote")
+else:
+    print("You cannot vote")
