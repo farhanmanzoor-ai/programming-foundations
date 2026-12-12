@@ -1,0 +1,9 @@
+#sum of two numbers
+
+x = int(input("enter first no:"))
+y = int(input("enter second no:"))
+
+sum = x + y
+print("the sum of two numbers is:",sum)
+
+
