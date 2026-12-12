@@ -1,0 +1,34 @@
+# strings
+
+#1.create a string
+name = "farhan"
+print(name)
+
+#2.str length
+text = "python programming"
+print(len(text))
+
+#3.accessing char
+word = "python"
+print(word[0])
+print(word[-1])
+
+#4.string slicing
+word = "programming"
+print(word[0:6])
+print(word[3:])
+print(word[:5])
+
+#5.uppercase and lowecase
+text = "hello python"
+print(text.upper())
+print(text.lower())
+
+#6. replace
+text = "i love java"
+print(text.replace("java","python"))
+
+#7. string concatination
+first = "hello"
+second = "farhan"
+print(first + " " + second)
