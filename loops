@@ -1,0 +1,117 @@
+# 04 - LOOPS
+# Python Practice - Programming Foundations
+
+# 1. Simple FOR loop
+for i in range(5):
+    print(i)
+
+
+# 2. FOR loop from 1 to 10
+for i in range(1, 11):
+    print(i)
+
+
+# 3. Print even numbers
+for i in range(2, 21, 2):
+    print(i)
+
+
+# 4. Print odd numbers
+for i in range(1, 20, 2):
+    print(i)
+
+
+# 5. Multiplication table
+num = 5
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
+
+
+# 6. Sum of first 10 natural numbers
+total = 0
+
+for i in range(1, 11):
+    total = total + i
+
+print("Sum =", total)
+
+
+# 7. FACTORIAL USING FOR LOOP
+num = 5
+factorial = 1
+
+for i in range(1, num + 1):
+    factorial = factorial * i
+
+print("Factorial =", factorial)
+
+
+# 8. SIMPLE WHILE LOOP
+i = 1
+
+while i <= 5:
+    print(i)
+    i = i + 1
+
+
+# 9. REVERSE COUNTING
+i = 10
+
+while i >= 1:
+    print(i)
+    i = i - 1
+
+
+# 10. SUM OF DIGITS
+num = 1234
+total = 0
+
+while num > 0:
+    digit = num % 10
+    total = total + digit
+    num = num // 10
+
+print("Sum of digits =", total)
+
+
+# 11. BREAK STATEMENT
+for i in range(1, 11):
+    if i == 5:
+        break
+    print(i)
+
+
+# 12. CONTINUE STATEMENT
+for i in range(1, 11):
+    if i == 5:
+        continue
+    print(i)
+
+
+# 13. NESTED LOOPS
+for i in range(1, 4):
+    for j in range(1, 4):
+        print(i, j)
+
+
+# 14. PRINT STAR PATTERN
+for i in range(1, 6):
+    print("*" * i)
+
+
+# 15. USER INPUT MULTIPLICATION TABLE
+num = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
+
+
+# 16. USER INPUT FACTORIAL
+num = int(input("Enter a number: "))
+factorial = 1
+
+for i in range(1, num + 1):
+    factorial = factorial * i
+
+print("Factorial =", factorial)
